@@ -1,5 +1,9 @@
 # Happy New Year 2027 ✨
 
+> 🌐 **Live Website (GitHub Pages):** [https://akshaj-kumar.github.io/new-year-2027/](https://akshaj-kumar.github.io/new-year-2027/)  
+> 📦 **GitHub Repository:** [https://github.com/Akshaj-Kumar/new-year-2027](https://github.com/Akshaj-Kumar/new-year-2027)  
+> ⚡ **Vercel Live Preview:** [https://fast-bamboo-g0axtge.tmp.now](https://fast-bamboo-g0axtge.tmp.now) ([Claim Deployment](https://vercel.com/claim-deployment?code=7beddf41-a474-4ed6-9dcb-b1723856d693))
+
 An interactive, animated New Year 2027 surprise website built with React, Vite, Tailwind CSS, Framer Motion, Canvas Confetti, and Web Audio synthesis.
 
 ## Interactive Scenes
