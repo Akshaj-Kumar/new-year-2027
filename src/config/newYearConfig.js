@@ -90,6 +90,24 @@ export const defaultConfig = {
       caption: 'Quiet nights under the same moon',
       rotate: -2,
     },
+    {
+      id: 4,
+      image: './images/moment4.jpg',
+      caption: 'Sparkling nights & bright wishes',
+      rotate: 2.5,
+    },
+    {
+      id: 5,
+      image: './images/moment5.jpg',
+      caption: 'Warm coffee & cozy evenings',
+      rotate: -3,
+    },
+    {
+      id: 6,
+      image: './images/moment6.jpg',
+      caption: 'Chasing golden sunsets ahead',
+      rotate: 2,
+    },
   ],
 
   // Scene 5: Greeting Card

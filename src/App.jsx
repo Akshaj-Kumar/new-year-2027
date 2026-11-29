@@ -17,7 +17,7 @@ function loadConfig() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultConfig;
-    return { ...defaultConfig, ...JSON.parse(raw) };
+    return { ...defaultConfig, ...JSON.parse(raw), moments: defaultConfig.moments };
   } catch {
     return defaultConfig;
   }

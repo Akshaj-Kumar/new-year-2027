@@ -1,10 +1,19 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { soundEngine } from '../utils/soundEngine';
 
+function shuffleMoments(list) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export default function SceneMoments({ config, onComplete }) {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const moments = config.moments;
+  const moments = useMemo(() => shuffleMoments(config.moments), [config.moments]);
 
   const handleNext = () => {
     soundEngine.playPolaroidFlip();
